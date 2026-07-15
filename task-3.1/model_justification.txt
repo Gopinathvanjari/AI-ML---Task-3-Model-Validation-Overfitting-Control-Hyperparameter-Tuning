@@ -1,0 +1,31 @@
+
+FINAL MODEL SELECTION JUSTIFICATION
+------------------------------------
+Selected Model : Tuned Decision Tree
+Test RMSE      : 0.6454
+Test R2 Score  : 0.6821
+
+Why this model was selected:
+- Among Linear Regression, tuned Ridge Regression, and a tuned Decision Tree,
+  "Tuned Decision Tree" produced the lowest test RMSE and highest R2 score,
+  meaning it generalizes best to unseen data.
+
+How overfitting was reduced:
+- An unconstrained Decision Tree showed a large gap between train RMSE
+  (0.0000) and test RMSE (0.7086), confirming overfitting.
+- GridSearchCV was used to search over max_depth and min_samples_split,
+  which constrains tree growth and controls variance. The tuned tree's
+  train RMSE (0.4804) and test RMSE (0.6454) are much closer
+  together, showing overfitting was reduced.
+
+Why cross-validation results are trusted:
+- Cross-validation (5-fold) evaluates each model on 5 different train/test
+  splits instead of relying on a single split, giving a more stable and
+  realistic estimate of real-world performance.
+
+Trade-offs between simplicity and performance:
+- Linear/Ridge Regression are simple, interpretable, and fast, but cannot
+  capture non-linear relationships in the data.
+- The tuned Decision Tree can capture non-linear patterns and achieved
+  better performance,
+  at the cost of being somewhat less interpretable than a linear model.

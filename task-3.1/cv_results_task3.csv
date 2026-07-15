@@ -1,0 +1,4 @@
+,CV RMSE (mean),CV RMSE (std)
+Linear Regression,0.7459,0.0437
+Ridge Regression,0.7459,0.0438
+Decision Tree (max_depth=5),0.8141,0.0563

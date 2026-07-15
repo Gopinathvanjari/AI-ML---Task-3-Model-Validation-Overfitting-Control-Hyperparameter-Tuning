@@ -1,0 +1,4 @@
+Model,RMSE,R2 Score
+Linear Regression,0.7456,0.5758
+Tuned Ridge Regression,0.7456,0.5758
+Tuned Decision Tree,0.6454,0.6821
